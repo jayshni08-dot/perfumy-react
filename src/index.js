@@ -1,0 +1,28 @@
+
+import ReactDOM from 'react-dom/client';
+import "./style.css" 
+
+import Navbar from "./components/Navbar"
+import Products from "./components/Products"
+import Search from "./components/Search"
+import About from "./components/About"
+import Footer from "./components/Footer"
+
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+
+
+``
+
+
+
+
+root.render(
+  <div>
+    <Navbar></Navbar>
+    <Search></Search>
+    <Products></Products>
+    <About></About>
+    <Footer></Footer>
+  </div>);
+
